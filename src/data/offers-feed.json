@@ -712,14 +712,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/moznost-splatek-2-kk-s-balkonem-v-komplexu-garden-u-varny-moderni-apartmany-jen-360-m-od-more/18050?aff=l4todz91fb"
   },
   {
-    "id": "feed-18093",
-    "title": "Prostorný apartmán 3+kk s výhledem na hory v luxusním komplexu Cornelia Boutique & SPA, Bansko",
-    "country": "cz",
-    "price": "110 000 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/18093_0613545374.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-apartman-3-kk-s-vyhledem-na-hory-v-luxusnim-komplexu-cornelia-boutique-spa-bansko/18093?aff=l4todz91fb"
-  },
-  {
     "id": "feed-18097",
     "title": "Nový 2+kk, výhled na moře, prostorná terasa, vhodný na pronájem, Byala",
     "country": "cz",
@@ -3998,5 +3990,13 @@
     "price": "54 414 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/229761_1768981117.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-utulny-apartman-2-patro-v-ulcinj/22976?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-20577",
+    "title": "Útulný apartmán blízko centra a dostupné pláže v Ulcinji",
+    "country": "cz",
+    "price": "53 028 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/205772_1764324489.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/utulny-apartman-blizko-centra-a-dostupne-plaze-v-ulcinji/20577?aff=l4todz91fb"
   }
 ]
