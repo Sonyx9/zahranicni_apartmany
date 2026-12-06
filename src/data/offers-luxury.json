@@ -1648,14 +1648,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/luxusni-vila-se-zahradou-a-bazenem-atalaya-estepona/31057?aff=l4todz91fb"
   },
   {
-    "id": "feed-31193",
-    "title": "Elegantní vily u moře, San Pedro Alcántara",
-    "country": "cz",
-    "price": "4.3 mil. €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/31193_17841839270.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/elegantni-vily-u-more-san-pedro-alcantara/31193?aff=l4todz91fb"
-  },
-  {
     "id": "feed-31201",
     "title": "Luxusní vila u Puerto Banús, Atalaya, Estepona",
     "country": "cz",
@@ -3998,5 +3990,13 @@
     "price": "984 000 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29906_17824392551.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/viewpoint-hills-vila-c-1256/29906?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29905",
+    "title": "NEBESKÁ VILLA 3",
+    "country": "cz",
+    "price": "637 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29905_17824392411.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/nebeska-villa-3/29905?aff=l4todz91fb"
   }
 ]
