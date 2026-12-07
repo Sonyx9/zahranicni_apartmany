@@ -2584,14 +2584,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/santa-elena-v19/32048?aff=l4todz91fb"
   },
   {
-    "id": "feed-32047",
-    "title": "Samostatně stojící vila v Pegia - Sea Caves, Paphos",
-    "country": "cz",
-    "price": "2.6 mil. €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/32047_17849175321.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-pegia-sea-caves-paphos/32047?aff=l4todz91fb"
-  },
-  {
     "id": "feed-32046",
     "title": "Samostatně stojící vila v Moni, Limassol",
     "country": "cz",
@@ -2614,14 +2606,6 @@
     "price": "700 000 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/32041_17849172391.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-paramythe-limassol/32041?aff=l4todz91fb"
-  },
-  {
-    "id": "feed-32038",
-    "title": "Samostatně stojící vila v Tala, Paphos",
-    "country": "cz",
-    "price": "1.1 mil. €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/32038_17849169471.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-tala-paphos/32038?aff=l4todz91fb"
   },
   {
     "id": "feed-32037",
@@ -2902,14 +2886,6 @@
     "price": "1.8 mil. €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/31936_17849121251.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-potamos-germasogeias-limassol/31936?aff=l4todz91fb"
-  },
-  {
-    "id": "feed-31929",
-    "title": "Samostatně stojící vila v Ayios Athanasios, Limassol",
-    "country": "cz",
-    "price": "610 000 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/31929_17849118221.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-ayios-athanasios-limassol/31929?aff=l4todz91fb"
   },
   {
     "id": "feed-31925",
@@ -3998,5 +3974,29 @@
     "price": "637 000 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29905_17824392411.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/nebeska-villa-3/29905?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29901",
+    "title": "Aquamarine Coastal Villas - Vila č. 14",
+    "country": "cz",
+    "price": "795 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29901_17824302291.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/aquamarine-coastal-villas-vila-c-14/29901?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29900",
+    "title": "Císařské rezidence - Vila č. 13",
+    "country": "cz",
+    "price": "1.6 mil. €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29900_17824302251.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/cisarske-rezidence-vila-c-13/29900?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29873",
+    "title": "Plážové vily Pelagos - Vila č. 20",
+    "country": "cz",
+    "price": "981 800 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29873_17823834461.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/plazove-vily-pelagos-vila-c-20/29873?aff=l4todz91fb"
   }
 ]
