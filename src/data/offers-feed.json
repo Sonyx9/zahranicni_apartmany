@@ -224,14 +224,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/3-kk-v-novostavbe-a-s-vyhledem-na-more-100-metru-od-plaze-a-krasnych-stezkach-kavarna-bulharsko/16246?aff=l4todz91fb"
   },
   {
-    "id": "feed-16257",
-    "title": "kompletně zařízený 2+kk s výhledem na moře, komplex Kavarna Hills, Kavarna",
-    "country": "cz",
-    "price": "54 900 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/1625718_1739979386.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/kompletne-zarizeny-2-kk-s-vyhledem-na-more-komplex-kavarna-hills-kavarna/16257?aff=l4todz91fb"
-  },
-  {
     "id": "feed-16275",
     "title": "Zařízený 3+kk s výhledem na moře, dvě koupelny, velká terasa, Kavarna",
     "country": "cz",
@@ -2448,14 +2440,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-3-kk-s-terasou-v-lighthouse-golf-and-spa-resort-balcik/22928?aff=l4todz91fb"
   },
   {
-    "id": "feed-22913",
-    "title": "Výhled na moře a klid u pláže - dvoupokojový apartmán v komplexu Sunset, Ravda",
-    "country": "cz",
-    "price": "75 900 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/22913_17688330243.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/vyhled-na-more-a-klid-u-plaze-dvoupokojovy-apartman-v-komplexu-sunset-ravda/22913?aff=l4todz91fb"
-  },
-  {
     "id": "feed-22892",
     "title": "Klidný třípokojový apartmán s nízkými náklady → prostor a pohoda → Aheloy, Bulharsko",
     "country": "cz",
@@ -2702,14 +2686,6 @@
     "price": "68 500 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/23472_2775779662.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/novy-2-kk-u-more-bez-poplatku-za-udrzbu-a-moznost-splatek-pomorie/23472?aff=l4todz91fb"
-  },
-  {
-    "id": "feed-23385",
-    "title": "Prostorný dvoupokojový apartmán s atmosférou klidu - blízko moře a služeb - Sveti Vlas",
-    "country": "cz",
-    "price": "110 000 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/23385_17700480345.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-dvoupokojovy-apartman-s-atmosferou-klidu-blizko-more-a-sluzeb-sveti-vlas/23385?aff=l4todz91fb"
   },
   {
     "id": "feed-23496",
@@ -3552,14 +3528,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/mezonet-2-kk-jen-600m-od-more-gerber-3-slunecni-pobrezi/26939?aff=l4todz91fb"
   },
   {
-    "id": "feed-26894",
-    "title": "Nádherný apartmán s jednou ložnicí v komplexu Famagusta, město. Aheloy",
-    "country": "cz",
-    "price": "83 000 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/26894_17764236334.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/nadherny-apartman-s-jednou-loznici-v-komplexu-famagusta-mesto-aheloy/26894?aff=l4todz91fb"
-  },
-  {
     "id": "feed-26980",
     "title": "Prostorný 2+kk v komplexu Royal Sun, Sluneční pobřeží",
     "country": "cz",
@@ -3944,14 +3912,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/elegantni-apartman-2-kk-nekonecne-panorama-more-sveti-vlas/28875?aff=l4todz91fb"
   },
   {
-    "id": "feed-29086",
-    "title": "Mořská panoramata a klid bez davů – vaše studio v Byale",
-    "country": "cz",
-    "price": "56 000 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29086_0574220902.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/morska-panoramata-a-klid-bez-davu-vase-studio-v-byale/29086?aff=l4todz91fb"
-  },
-  {
     "id": "feed-22980",
     "title": "Praktický apartmán, terasa a klid blízko centra Ulcinje",
     "country": "cz",
@@ -3998,5 +3958,45 @@
     "price": "86 500 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/28896_6722685336.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/premiovy-apartman-2-kk-prvni-rada-u-plaze-sveti-vlas/28896?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29259",
+    "title": "Apartmán 2+kk přímo u pláže s výhledem na moře – Turtles Beach Resort, Hurghada",
+    "country": "cz",
+    "price": "83 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29259_3447198601.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/apartman-2-kk-primo-u-plaze-s-vyhledem-na-more-turtles-beach-resort-hurghada/29259?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29274",
+    "title": "Prostor, který dává svobodu – velkorysý apartmán pár kroků od moře ve Sveti Vlasu",
+    "country": "cz",
+    "price": "124 500 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/2927413_1781536701.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostor-ktery-dava-svobodu-velkorysy-apartman-par-kroku-od-more-ve-sveti-vlasu/29274?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29286",
+    "title": "Prostor, světlo a velká terasa – váš apartmán v Balkan Breeze, Slunečné pobřeží",
+    "country": "cz",
+    "price": "77 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/2928614_1781537475.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostor-svetlo-a-velka-terasa-vas-apartman-v-balkan-breeze-slunecne-pobrezi/29286?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-28888",
+    "title": "Prostorný apartmán 3+kk na první linii u moře s velkými terasami v Elenite",
+    "country": "cz",
+    "price": "121 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/28888_5460348778.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-apartman-3-kk-na-prvni-linii-u-more-s-velkymi-terasami-v-elenite/28888?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29222",
+    "title": "Prostorný 2+kk s výhledem na moře, 5* komplex v první linií, Marina Cape, Aheloy, Bulharsko",
+    "country": "cz",
+    "price": "99 400 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29222_2524997929.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-2-kk-s-vyhledem-na-more-5-komplex-v-prvni-linii-marina-cape-aheloy-bulharsko/29222?aff=l4todz91fb"
   }
 ]
