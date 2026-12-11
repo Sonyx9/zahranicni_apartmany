@@ -2448,14 +2448,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-chlorace-paphos/32104?aff=l4todz91fb"
   },
   {
-    "id": "feed-32101",
-    "title": "Samostatně stojící vila v Ayios Ioannis, Limassol",
-    "country": "cz",
-    "price": "1.1 mil. €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/32101_17849208311.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-ayios-ioannis-limassol/32101?aff=l4todz91fb"
-  },
-  {
     "id": "feed-32100",
     "title": "Samostatně stojící vila v Tala, Paphos",
     "country": "cz",
@@ -2654,14 +2646,6 @@
     "price": "2.5 mil. €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/32020_17849160601.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/bungalov-v-pegia-sea-caves-paphos/32020?aff=l4todz91fb"
-  },
-  {
-    "id": "feed-32018",
-    "title": "Samostatně stojící vila v Ayios Athanasios, Limassol",
-    "country": "cz",
-    "price": "2.5 mil. €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/32018_17849160461.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-ayios-athanasios-limassol/32018?aff=l4todz91fb"
   },
   {
     "id": "feed-32017",
@@ -3998,5 +3982,21 @@
     "price": "981 800 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29873_17823834461.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/plazove-vily-pelagos-vila-c-20/29873?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29872",
+    "title": "Plážové vily Pelagos - Vila č. 50",
+    "country": "cz",
+    "price": "820 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29872_17823834411.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/plazove-vily-pelagos-vila-c-50/29872?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29871",
+    "title": "NEBESKÁ VILLA 14",
+    "country": "cz",
+    "price": "647 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29871_17823834261.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/nebeska-villa-14/29871?aff=l4todz91fb"
   }
 ]
