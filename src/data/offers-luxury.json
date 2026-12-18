@@ -1936,14 +1936,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/dvojdomek-v-empe-paphos/32284?aff=l4todz91fb"
   },
   {
-    "id": "feed-32283",
-    "title": "Samostatně stojící vila v Ayia Napa, Famagusta",
-    "country": "cz",
-    "price": "525 000 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/32283_17849310481.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-ayia-napa-famagusta/32283?aff=l4todz91fb"
-  },
-  {
     "id": "feed-32282",
     "title": "DELEAR VILLA 6",
     "country": "cz",
@@ -2827,7 +2819,7 @@
     "id": "feed-31946",
     "title": "Samostatně stojící vila v Sotiře, Limassol",
     "country": "cz",
-    "price": "485 000 €",
+    "price": "511 219 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/31946_17849124661.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/samostatne-stojici-vila-v-sotire-limassol/31946?aff=l4todz91fb"
   },
@@ -3998,5 +3990,13 @@
     "price": "647 000 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29871_17823834261.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/nebeska-villa-14/29871?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29868",
+    "title": "Viewpoint Hills - Vila č. 1247-V1",
+    "country": "cz",
+    "price": "706 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29868_17823816501.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/viewpoint-hills-vila-c-1247-v1/29868?aff=l4todz91fb"
   }
 ]

@@ -2328,14 +2328,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/klid-zelen-a-more-na-dosah-apartman-2-kk-v-elitonia-garden-4-ravda/22783?aff=l4todz91fb"
   },
   {
-    "id": "feed-22768",
-    "title": "Klid mezi mořem a horami - elegantní apartmán s terasami a výhledem na moře ve Sveti Vlas",
-    "country": "cz",
-    "price": "98 000 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/22768_176831462512.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/klid-mezi-morem-a-horami-elegantni-apartman-s-terasami-a-vyhledem-na-more-ve-sveti-vlas/22768?aff=l4todz91fb"
-  },
-  {
     "id": "feed-22730",
     "title": "Luxusní 2+kk v komplexu Harmony Suites Monte Carlo, Sluneční pobřeží",
     "country": "cz",
@@ -3592,14 +3584,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-apartman-1-kk-s-velikou-terasou-jen-par-minut-od-plaze-slunecne-pobrezi/27172?aff=l4todz91fb"
   },
   {
-    "id": "feed-27219",
-    "title": "Prostorné studio s terasou pár minut od pláže a minimálními náklady, Slunečné pobřeží",
-    "country": "cz",
-    "price": "63 900 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/27219_17774784388.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorne-studio-s-terasou-par-minut-od-plaze-a-minimalnimi-naklady-slunecne-pobrezi/27219?aff=l4todz91fb"
-  },
-  {
     "id": "feed-27040",
     "title": "Prostorný 2+kk s výhledem  na bazén, v komplexu Sunny Day 5, Tankovo",
     "country": "cz",
@@ -3998,5 +3982,21 @@
     "price": "99 400 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29222_2524997929.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-2-kk-s-vyhledem-na-more-5-komplex-v-prvni-linii-marina-cape-aheloy-bulharsko/29222?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29449",
+    "title": "Apartmán 2+kk se soukromou terasou a přímým vstupem k bazénu – Sky El Gandoul Resort, Hurghada",
+    "country": "cz",
+    "price": "81 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29449_7170860071.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/apartman-2-kk-se-soukromou-terasou-a-primym-vstupem-k-bazenu-sky-el-gandoul-resort-hurghada/29449?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29501",
+    "title": "Slunce, pohodlí a letní atmosféra – váš apartmán na Slunečném pobřeží, Bulharsko",
+    "country": "cz",
+    "price": "85 500 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29501_7665849757.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/slunce-pohodli-a-letni-atmosfera-vas-apartman-na-slunecnem-pobrezi-bulharsko/29501?aff=l4todz91fb"
   }
 ]
