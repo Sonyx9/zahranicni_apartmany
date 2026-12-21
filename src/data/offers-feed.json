@@ -1600,14 +1600,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/slunce-klid-a-vyhled-na-more-vas-apartman-v-sea-dreams-apartment-sveti-vlas/19904?aff=l4todz91fb"
   },
   {
-    "id": "feed-19913",
-    "title": "2+kk s výhledem na moře v prestižním komplexu Crown Fort Club, Sveti Vlas",
-    "country": "cz",
-    "price": "95 900 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/19913_5143267466.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/2-kk-s-vyhledem-na-more-v-prestiznim-komplexu-crown-fort-club-sveti-vlas/19913?aff=l4todz91fb"
-  },
-  {
     "id": "feed-19912",
     "title": "Útulný 2+kk, top poloha, komplex Gerber 2, Sluneční pobřeží",
     "country": "cz",
@@ -3998,5 +3990,13 @@
     "price": "85 500 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29501_7665849757.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/slunce-pohodli-a-letni-atmosfera-vas-apartman-na-slunecnem-pobrezi-bulharsko/29501?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29594",
+    "title": "Apartmán v celoročním resortu u moře • soukromá pláž • bazény • aquapark • Pasivní příjem. Gruzia",
+    "country": "cz",
+    "price": "125 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29594_8726530758.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/apartman-v-celorocnim-resortu-u-more-o-soukroma-plaz-o-bazeny-o-aquapark-o-pasivni-prijem-gruzia/29594?aff=l4todz91fb"
   }
 ]
