@@ -475,7 +475,7 @@
     "id": "feed-18036",
     "title": "Velký dům s bazénem a výhledem na moře, Bojurets, Kavarna",
     "country": "cz",
-    "price": "560 000 €",
+    "price": "610 000 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/18036_4404645177.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/velky-dum-s-bazenem-a-vyhledem-na-more-bojurets-kavarna/18036?aff=l4todz91fb"
   },
@@ -1398,14 +1398,6 @@
     "price": "349 900 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/298250_1782335687.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-tripatrovy-dum-s-vyhledem-na-more-a-velkou-zahradou-v-kosaritsa-colakova-cesma/29825?aff=l4todz91fb"
-  },
-  {
-    "id": "feed-30104",
-    "title": "Prostorná dvoupodlažní vila s panoramatickým výhledem na moře – Floral Hills, Aheloy",
-    "country": "cz",
-    "price": "203 000 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/301043_1782844557.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorna-dvoupodlazni-vila-s-panoramatickym-vyhledem-na-more-floral-hills-aheloy/30104?aff=l4todz91fb"
   },
   {
     "id": "feed-28856",
@@ -3998,5 +3990,13 @@
     "price": "575 000 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29797_17822754431.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/santa-elena-v31/29797?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29791",
+    "title": "SANTA ELENA V29",
+    "country": "cz",
+    "price": "575 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29791_17822664481.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/santa-elena-v29/29791?aff=l4todz91fb"
   }
 ]
