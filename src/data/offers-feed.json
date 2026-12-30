@@ -1032,14 +1032,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-apartman-s-terasou-klidna-lokalita-bozhurets-kavarna/18810?aff=l4todz91fb"
   },
   {
-    "id": "feed-18890",
-    "title": "Luxusní studio v Edelma Sahl Hasheesh – 52 m² jen 150 metrů od pláže, komplex a lokalita pro náročné",
-    "country": "cz",
-    "price": "80 500 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/18890_2781470571.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/luxusni-studio-v-edelma-sahl-hasheesh-52-m-2-jen-150-metru-od-plaze-komplex-a-lokalita-pro-narocne/18890?aff=l4todz91fb"
-  },
-  {
     "id": "feed-18897",
     "title": "Útulné studio s výhledem na bazén v Jasmine Club – Slunečné pobřeží",
     "country": "cz",
@@ -3576,14 +3568,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/svetle-studio-s-terasou-300-metru-od-plaze-slunecne-pobrezi/27393?aff=l4todz91fb"
   },
   {
-    "id": "feed-27547",
-    "title": "Prostorný apartmán 2+kk s částečným výhledem na moře v resortu Selena Bay | Hurghada",
-    "country": "cz",
-    "price": "103 900 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/27547_3428048043.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-apartman-2-kk-s-castecnym-vyhledem-na-more-v-resortu-selena-bay-hurghada/27547?aff=l4todz91fb"
-  },
-  {
     "id": "feed-27548",
     "title": "Prodej nového 2+kk s výhledem na bazén v La Bella Resort – exkluzivní lokalita Mamsha, Hurghada",
     "country": "cz",
@@ -3998,5 +3982,21 @@
     "price": "94 000 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29815_17823006483.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/ravda-bulharsko-prostorny-apartman-jen-200-metru-od-plaze-v-oblibenem-resortu-u-nesebaru/29815?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-30008",
+    "title": "Prostorný apartmán 2+kk přímo u pláže | 66,78 m² | Privilege Fort Beach, Elenite",
+    "country": "cz",
+    "price": "67 000 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/30008_17825778311.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-apartman-2-kk-primo-u-plaze-66-78-m-2-privilege-fort-beach-elenite/30008?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29940",
+    "title": "Elegance, klid a život u moře – vaše studio vi Nesebarem, luxusní komplex Esteban, Bulharsko",
+    "country": "cz",
+    "price": "81 900 €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29940_178248783213.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/elegance-klid-a-zivot-u-more-vase-studio-vi-nesebarem-luxusni-komplex-esteban-bulharsko/29940?aff=l4todz91fb"
   }
 ]
