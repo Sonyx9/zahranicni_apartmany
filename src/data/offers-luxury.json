@@ -1128,14 +1128,6 @@
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/moderni-3loznicova-vila-400-m-od-plaze-v-prestizni-lokalite-tombs-of-the-kings-paphos/26981?aff=l4todz91fb"
   },
   {
-    "id": "feed-26997",
-    "title": "Prostorný dům u moře → vysoký investiční potenciál a klidná lokalita → Bulharsko",
-    "country": "cz",
-    "price": "233 500 €",
-    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/26997_17768826251.jpg",
-    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-dum-u-more-vysoky-investicni-potencial-a-klidna-lokalita-bulharsko/26997?aff=l4todz91fb"
-  },
-  {
     "id": "feed-27338",
     "title": "Velká vila s bazénem kousek od moře v Protarasu",
     "country": "cz",
@@ -3998,5 +3990,13 @@
     "price": "575 000 €",
     "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29791_17822664481.jpg",
     "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/santa-elena-v29/29791?aff=l4todz91fb"
+  },
+  {
+    "id": "feed-29789",
+    "title": "Královské rezidence - Vila č. 419 (Stará 480)",
+    "country": "cz",
+    "price": "1.2 mil. €",
+    "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29789_17822664421.jpg",
+    "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/kralovske-rezidence-vila-c-419-stara-480/29789?aff=l4todz91fb"
   }
 ]
