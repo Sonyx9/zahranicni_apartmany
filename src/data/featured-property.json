@@ -1,27 +1,27 @@
 {
   "properties": [
     {
-      "title": "Prostorný byt 2+1, dvě terasy a přístup k bazénu v prestižní části Larnaky, Kypr",
-      "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/305096_1783939524.jpg",
-      "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorny-byt-2-1-dve-terasy-a-pristup-k-bazenu-v-prestizni-casti-larnaky-kypr/30509?aff=l4todz91fb",
-      "price": "835 000 €",
-      "state": "Kypr"
-    },
-    {
-      "title": "Moderní apartmán 3+1 s prostornou terasou v atraktivní části Pafosu",
-      "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/29270_17815356411.jpg",
-      "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/moderni-apartman-3-1-s-prostornou-terasou-v-atraktivni-casti-pafosu/29270?aff=l4todz91fb",
-      "price": "410 000 €",
-      "state": "Kypr"
-    },
-    {
       "title": "Elegantní byt 2+1 s terasou v oblasti Deryneia, Kypr",
       "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/303160_1783418241.jpg",
       "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/elegantni-byt-2-1-s-terasou-v-oblasti-deryneia-kypr/30316?aff=l4todz91fb",
       "price": "195 000 €",
       "state": "Kypr"
+    },
+    {
+      "title": "Apartmán v Kato Paphos, Paphos",
+      "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/36144_17927580361.jpg",
+      "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/apartman-v-kato-paphos-paphos/36144?aff=l4todz91fb",
+      "price": "1.2 mil. €",
+      "state": "Kypr"
+    },
+    {
+      "title": "Apartmán v Kato Paphos, Paphos",
+      "image": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/36147_17927583181.jpg",
+      "url": "https://www.mojenemovitostumore.cz/nemovitosti/detail/apartman-v-kato-paphos-paphos/36147?aff=l4todz91fb",
+      "price": "576 870 €",
+      "state": "Kypr"
     }
   ],
-  "date": "2027-01-01",
-  "nextChangeAt": "2027-01-02T01:00:00.000Z"
+  "date": "2027-01-02",
+  "nextChangeAt": "2027-01-03T01:00:00.000Z"
 }
